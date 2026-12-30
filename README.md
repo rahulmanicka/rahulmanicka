@@ -1,17 +1,18 @@
 # Hey, I'm Rahul 👋
 
-I'm a rising senior at Irvington High School in Fremont, CA, building hardware and AI and competing nationally in finance case competitions.
+I'm a senior at Irvington High School in Fremont, CA, building hardware and AI and competing nationally in finance case competitions.
 
 ![Skills](https://skillicons.dev/icons?i=js,ts,py,cpp,react,nextjs,html,css)
 
 ---
 
-* 2x 1st Place, FBLA State Championship – Banking & Financial Systems – 6th Nationally, NLC 2025
-* Innovation Award – BBAY (Berkeley Business Academy for Youth), 9% Acceptance Rate
-* Vice President – Irvington High School FBLA Chapter, built Minicon, a school-wide pitch competition, from scratch
-* Co-Founder, CEO – [Mistio](https://mistio.app), AI-powered vape-detection sensors for schools – 2nd Place ACSEF, Top 100 Blue Ocean, Patent Pending
+* 2x California FBLA State Champion – Intro to Event Planning (2025), Banking & Financial Systems (2026)
+* 6th Nationally, Intro to Event Planning – FBLA National Leadership Conference 2025
+* Innovation Award – Berkeley Haas Summer Founder Bootcamp (B-BAY), 10% Acceptance Rate
+* VP of Programs – Irvington High School FBLA Chapter, organized Minicon, a county-wide pitch competition
+* Co-Founder, CEO – [Mistio](https://mistio.app), battery-powered vape-detection sensors for schools – 2nd Place ACSEF (Embedded Systems), Top 250 of 23,000+ in Blue Ocean, Patent Pending
 
-Also Co-Founder of [Continuum Operations](https://continuumoperations.co), an AI-powered B2B lead-generation system that finds, contacts, and books meetings with decision-makers on autopilot. Piano for 6+ years – the one thing that predates all of this.
+Also Co-Founder of [Continuum Operations](https://continuumoperations.co), a growth agency that brings new patients to orthodontic, dental, and other healthcare practices through ads, SEO, and AI follow-up. Piano for 6+ years – the one thing that predates all of this.
 
 ---
 
@@ -21,10 +22,6 @@ Also Co-Founder of [Continuum Operations](https://continuumoperations.co), an AI
 <td width="50%"><a href="https://mistio.app"><img src="assets/mistio-landing.jpg" width="100%"/></a><br><sub>Mistio sensor hardware</sub></td>
 </tr>
 </table>
-
----
-
-![Rahul's GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rahulmanicka&theme=radical)
 
 ---
 
