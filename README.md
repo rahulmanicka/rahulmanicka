@@ -17,15 +17,14 @@ Also Co-Founder of [Continuum Operations](https://continuumoperations.co), an AI
 
 <table>
 <tr>
-<td width="33%"><a href="https://continuumoperations.co"><img src="assets/continuum-landing.jpg" width="100%"/></a><br><sub>Continuum Operations — landing page</sub></td>
-<td width="33%"><a href="https://continuumoperations.co"><img src="assets/continuum-ai-demo.jpg" width="100%"/></a><br><sub>Talk to Continuum's AI agent, live</sub></td>
-<td width="33%"><a href="https://mistio.app"><img src="assets/mistio-sensor.png" width="100%"/></a><br><sub>Mistio sensor hardware</sub></td>
+<td width="50%"><a href="https://continuumoperations.co"><img src="assets/continuum-landing.jpg" width="100%"/></a><br><sub>Continuum Operations — landing page</sub></td>
+<td width="50%"><a href="https://mistio.app"><img src="assets/mistio-landing.jpg" width="100%"/></a><br><sub>Mistio sensor hardware</sub></td>
 </tr>
 </table>
 
 ---
 
-![Rahul's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rahulmanicka&show_icons=true&theme=radical&hide_border=true)
+![Rahul's GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rahulmanicka&theme=radical)
 
 ---
 
